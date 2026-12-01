@@ -1,16 +1,16 @@
 #!/usr/bin/env python3
-"""Refresh the colour schemes in public/index.html from Omarchy's themes.
+"""Refresh the colour schemes in public/index.html from SigmaOS's themes.
 
-Reads every theme Omarchy ships by default and maps its colors.toml onto the
+Reads every theme SigmaOS ships by default and maps its colors.toml onto the
 five colours this page uses. Nothing is invented — clicking the banner shows
 you the theme as the theme defines itself, dim links and all.
 
-    bin/build-themes [path-to-omarchy/themes]
+    bin/build-themes [path-to-sigmaos/themes]
 """
 
 import pathlib, re, sys
 
-DEFAULT = pathlib.Path('/usr/share/omarchy/themes')
+DEFAULT = pathlib.Path('/usr/share/sigmaos/themes')
 # background, banner, tagline, link, link hover, banner hover.
 ROLES = ['background', 'green', 'blue', 'bright_cyan', 'bright_foreground', 'accent']
 
