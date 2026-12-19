@@ -1,6 +1,6 @@
 ---
 name: sigmaos-oligarchy-maintenance
-description: Maintain SigmaOS-oligarchy (sigmaos): Maintain SigmaOS-oligarchy implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-oligarchy (sigmaos): Maintain SigmaOS-oligarchy implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-oligarchy Maintenance & Parity Skill
