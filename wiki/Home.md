@@ -1,6 +1,6 @@
 # SigmaOS-oligarchy
 
-SigmaOS -oligarchy component.
+> Forked from SigmaOS/oligarchy (MIT). See `SIGMAOS_FORK.md`.
 
 ## Overview
 
