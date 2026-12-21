@@ -2,7 +2,7 @@
 
 ## Overview
 
-`SigmaOS-oligarchy` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-oligarchy` — Oligarchy — SigmaOS video/call recorder (oligarchy.fyi): Cloudflare Worker page + Qt6 camera app with clip editing. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
