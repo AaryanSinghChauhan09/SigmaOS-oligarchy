@@ -1,6 +1,6 @@
 [component]
 name = "oligarchy"
-description = "> Forked from SigmaOS/oligarchy (MIT). See `SIGMAOS_FORK.md`"
+description = "SigmaOS-oligarchy — Messaging component for SigmaOS."
 id = "sigmaos-oligarchy"
 kind = "component"
 license = "GPL-3.0-or-later"
