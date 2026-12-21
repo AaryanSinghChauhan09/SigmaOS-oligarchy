@@ -1,7 +1,5 @@
 # fk-oligarchy
 
-> Forked from SigmaOS/oligarchy (MIT). See `SIGMAOS_FORK.md`.
-
 A Cloudflare Worker serving one static page for `oligarchy.fyi`: the OLIGARCHY
 banner over a tagline that rotates through the pitch for SigmaOS's patronage
 model — billionaire money in, free operating system out.

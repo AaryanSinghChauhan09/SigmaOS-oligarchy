@@ -1,7 +1,5 @@
 # SigmaOS-oligarchy
 
-> Forked from SigmaOS/oligarchy (MIT). See `SIGMAOS_FORK.md`.
-
 ## Overview
 
 `SigmaOS-oligarchy` is a SigmaOS component repository. It follows the fleet-wide
