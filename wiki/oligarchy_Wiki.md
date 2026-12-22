@@ -6,7 +6,7 @@ Oligarchy — SigmaOS video/call recorder (oligarchy.fyi): Cloudflare Worker pag
 
 SigmaOS-oligarchy is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-oligarchy`
 
 **Depends on:** (none)
 
