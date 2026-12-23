@@ -1,6 +1,6 @@
 [component]
 name = "oligarchy"
-description = "Oligarchy — SigmaOS video/call recorder (oligarchy.fyi): Cloudflare Worker page + Qt6 camera app with clip editing"
+description = "SigmaOS video/call recorder (oligarchy.fyi): Cloudflare Worker page + Qt6 camera app with clip editing"
 id = "sigmaos-oligarchy"
 kind = "component"
 license = "GPL-3.0-or-later"

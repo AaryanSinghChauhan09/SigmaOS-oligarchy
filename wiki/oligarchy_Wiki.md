@@ -1,6 +1,6 @@
 # SigmaOS-oligarchy Component Wiki
 
-Oligarchy — SigmaOS video/call recorder (oligarchy.fyi): Cloudflare Worker page + Qt6 camera app with clip editing
+SigmaOS video/call recorder (oligarchy.fyi): Cloudflare Worker page + Qt6 camera app with clip editing
 
 ## Overview
 
