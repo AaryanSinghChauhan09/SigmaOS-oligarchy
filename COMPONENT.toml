@@ -1,5 +1,5 @@
 [component]
-name = "oligarchy"
+name = "SigmaOS-oligarchy"
 description = "SigmaOS video/call recorder (oligarchy.fyi): Cloudflare Worker page + Qt6 camera app with clip editing"
 id = "sigmaos-oligarchy"
 kind = "component"
