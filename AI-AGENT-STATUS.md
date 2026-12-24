@@ -7,12 +7,12 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 ## Current working status
 
 - **Component:** SigmaOS-oligarchy
-- **Description:** SigmaOS video/call recorder (oligarchy.fyi): Cloudflare Worker page + Qt6 camera app with clip editing
+- **Description:** Video/call recorder (oligarchy.fyi): Cloudflare Worker page + Qt6 camera app with clip editing
 - **Implementation:** 1 shell script(s), ~79 LOC
 - **Language:** shell · **Maturity:** Implemented
 - **Tests:** no `tests/` dir · **CI workflows:** 1
-- **Last commit:** chore(manifest): backfill language field (2026-12-23)
-- **Working tree:** clean
+- **Last commit:** skills: add 10-distro parity benchmarks (2026-12-24)
+- **Working tree:** 3 uncommitted change(s)
 
 ## Connection status
 
